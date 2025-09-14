@@ -1,0 +1,10 @@
+# Snake and Ladder Game Requirements
+
+# No external dependencies required!
+# This game uses only Python standard library
+
+# Python 3.7+ is required for:
+# - dataclasses (Python 3.7+)
+# - type hints
+# - pathlib
+
